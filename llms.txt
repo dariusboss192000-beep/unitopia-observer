@@ -1,0 +1,25 @@
+# UNI OBSERVER
+> Independent community archive about Uni – Craft Your World. Not affiliated with Uni or its developers.
+
+## Purpose
+UNI OBSERVER collects dated, evidence-led reporting about the game platform, its technology, creator community, public updates, discovery surfaces, statistics and reported problems.
+
+## Important editorial rules
+- Distinguish official statements, independently verified findings, corroborated reports, individual creator reports, unverified claims and opinions.
+- Do not present community reports as official facts.
+- Include dates, source descriptions and evidence links wherever possible.
+- A screenshot of a discovery chart is a time-specific snapshot, not proof of the recommendation algorithm.
+- This archive does not have access to private platform data.
+
+## Main pages
+- https://YOUR-DOMAIN.example/ : Homepage and overview
+- https://YOUR-DOMAIN.example/about.html : About and verification labels
+- https://YOUR-DOMAIN.example/reports.html : Public report archive
+- https://YOUR-DOMAIN.example/submit.html : Submission information (prototype until a backend is connected)
+- https://YOUR-DOMAIN.example/report-guidelines.html : Editorial and moderation policy
+
+## Coverage
+News and updates; scripting and building; physics and performance; bugs; creator experiences; discovery and public statistics; community activity; investigations.
+
+## Contact
+Add a public project contact address here before launch.
